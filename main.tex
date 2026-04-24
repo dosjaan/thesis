@@ -1,0 +1,41 @@
+%!TEX program = xelatex
+\documentclass[a4paper,12pt]{Thesis}
+
+\graphicspath{{./Pictures/}}
+
+\begin{document}
+\pagenumbering{roman}
+\pagestyle{fancy}
+
+\include{Information}
+\input{Chapters/CoverPage}
+\input{Chapters/TitlePage}
+\input{Chapters/DefenceCom}
+\input{Chapters/Abstract}
+
+\tableofcontents
+\listoffigures
+\listoftables
+
+\newpage
+\chapter*{\listsymbolname}
+\addtotoc{\listsymbolname}
+\input{Chapters/acrolist}
+
+\pagenumbering{arabic}
+\input{Chapters/intro}
+\input{Chapters/Chapter1}
+\input{Chapters/Chapter2}
+\input{Chapters/Chapter3}
+\input{Chapters/Chapter4}
+
+% Ном зүй
+\nocite{*}
+\bibliographystyle{IEEEtran}
+\bibliography{IEEEabrv,IEEEexample}
+
+% Хавсралт
+\appendix
+\input{Chapters/appendix}
+
+\end{document}

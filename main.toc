@@ -1,0 +1,59 @@
+\xpginauxfiletrue 
+\selectlanguage *{mongolian}
+\contentsline {chapter}{Хураангуй}{i}{table.caption.3}%
+\contentsline {chapter}{Товчилсон үгсийн жагсаалт}{1}{chapter*.8}%
+\contentsline {chapter}{\numberline {1}Удиртгал}{2}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Судалгааны ач холбогдол}{3}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Судалгааны зорилт}{3}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Судалгааны арга зүй}{4}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Судалгааны бүтцийн тойм}{4}{section.1.4}%
+\contentsline {chapter}{\numberline {2}Онолын судалгаа}{6}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Ротари энкодер}{6}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Ротари энкодерийн ажиллах зарчим ба архитектур}{6}{subsection.2.1.1}%
+\contentsline {subsubsection}{Ажиллах зарчим}{7}{subsubsection*.9}%
+\contentsline {subsection}{\numberline {2.1.2}Ротари энкодерийн төрлүүд}{7}{subsection.2.1.2}%
+\contentsline {subsubsection}{Инкрементал энкодер}{7}{subsubsection*.10}%
+\contentsline {paragraph}{Дохионы бүтэц}{8}{paragraph*.12}%
+\contentsline {paragraph}{Quadrature декодлох}{9}{paragraph*.13}%
+\contentsline {paragraph}{Давуу тал}{9}{paragraph*.14}%
+\contentsline {paragraph}{Сул тал}{9}{paragraph*.15}%
+\contentsline {subsubsection}{Абсолют энкодер}{10}{subsubsection*.17}%
+\contentsline {paragraph}{Ажиллах зарчим}{10}{paragraph*.18}%
+\contentsline {paragraph}{Кодчилолын аргууд}{11}{paragraph*.19}%
+\contentsline {paragraph}{Олон эргэлтийн (Multi-turn) механизм}{11}{paragraph*.21}%
+\contentsline {paragraph}{Давуу тал}{12}{paragraph*.22}%
+\contentsline {paragraph}{Сул тал}{12}{paragraph*.23}%
+\contentsline {paragraph}{Хэрэглээ}{12}{paragraph*.24}%
+\contentsline {subsection}{\numberline {2.1.3}Мэдрэх технологиор ангилсан төрлүүд}{13}{subsection.2.1.3}%
+\contentsline {subsubsection}{Оптик энкодер}{13}{subsubsection*.25}%
+\contentsline {subsubsection}{Соронзон энкодер}{13}{subsubsection*.26}%
+\contentsline {subsubsection}{Механик энкодер}{14}{subsubsection*.27}%
+\contentsline {section}{\numberline {2.2}Омни дугуй}{14}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Омни дугуйны үүсэл, түүх}{14}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Омни дугуйны бүтэц ба ажиллах зарчим}{15}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}Омни дугуйны давуу болон сул талууд}{15}{subsection.2.2.3}%
+\contentsline {paragraph}{Давуу тал}{15}{paragraph*.29}%
+\contentsline {paragraph}{Сул тал}{15}{paragraph*.30}%
+\contentsline {subsection}{\numberline {2.2.4}Дөрвөн дугуйт X-drive кинематик (45° байрлал)}{15}{subsection.2.2.4}%
+\contentsline {subsubsection}{Inverse kinematics}{15}{subsubsection*.31}%
+\contentsline {subsection}{\numberline {2.2.5}Гурван дугуйт Kiwi-drive кинематик (120° байрлал)}{16}{subsection.2.2.5}%
+\contentsline {subsubsection}{Inverse kinematics}{16}{subsubsection*.33}%
+\contentsline {subsection}{\numberline {2.2.6}Нэг чиглэлийн хөдөлгөөний жишээ}{17}{subsection.2.2.6}%
+\contentsline {section}{\numberline {2.3}FPGA — Field-Programmable Gate Array}{17}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}FPGA-ийн үндсэн архитектур ба ажиллах зарчим}{17}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}FPGA-ийн дотоод санах ой ба DSP Slice}{19}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}HDL дизайны програмчлалын урсгал}{19}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.3.4}HDL код FPGA-ийн логик нөөцөд map болох нь}{19}{subsection.2.3.4}%
+\contentsline {subsection}{\numberline {2.3.5}Zynq SoC-ийн архитектур ба PS–PL холболтын дэд бүтэц}{20}{subsection.2.3.5}%
+\contentsline {subsection}{\numberline {2.3.6}AXI4 протоколын архитектур: AXI-Lite, AXI-Full ба AXI-Stream}{21}{subsection.2.3.6}%
+\contentsline {subsection}{\numberline {2.3.7}AXI4 протоколын архитектур: AXI-Lite, AXI-Full ба AXI-Stream}{22}{subsection.2.3.7}%
+\contentsline {subsection}{\numberline {2.3.8}PS–PL Interrupt Architecture}{23}{subsection.2.3.8}%
+\contentsline {subsection}{\numberline {2.3.9}AXI DMA ба өгөгдлийн урсгалын pipeline архитектур}{24}{subsection.2.3.9}%
+\contentsline {section}{\numberline {2.4}Омни дугуйт роботын кинематик}{25}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Омни дугуйт роботын координат олох алгоритм}{27}{section.2.5}%
+\contentsline {chapter}{\numberline {3}Хэрэгжүүлэлт}{29}{chapter.3}%
+\contentsline {chapter}{\numberline {4}}{30}{chapter.4}%
+\contentsline {chapter}{\numberline {5}Ишлэл хийх}{31}{chapter.5}%
+\contentsline {chapter}{\numberline {A}Хавсралтын нэр}{32}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Тэмдэглэгээнүүд}{32}{section.A.1}%
+\xpginauxfilefalse 
